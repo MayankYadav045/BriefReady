@@ -1,0 +1,357 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f8ff;
+    color: #20213a;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #6558e8;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    margin: 0 14px;
+    font-size: 14px;
+}
+
+.nav-btn, .main-btn {
+    background: #6558e8;
+    color: white;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 90px 10%;
+    gap: 45px;
+}
+
+.hero-content {
+    max-width: 570px;
+}
+
+.tag {
+    color: #6558e8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 49px;
+    line-height: 1.2;
+    margin: 22px 0;
+}
+
+.hero h1 span {
+    color: #6558e8;
+}
+
+.hero-content p {
+    color: #73738a;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.note {
+    font-size: 12px;
+}
+
+.hero-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 360px;
+    box-shadow: 0 10px 40px #00000010;
+}
+
+.card-top {
+    color: #6558e8;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-card h3 {
+    margin-bottom: 20px;
+}
+
+.status {
+    padding: 16px;
+    margin-top: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.status p {
+    margin-top: 8px;
+    font-weight: normal;
+    font-size: 12px;
+}
+
+.green {
+    background: #e9f8ef;
+    color: #16864f;
+}
+
+.yellow {
+    background: #fff5df;
+    color: #aa7518;
+}
+
+.red {
+    background: #ffeded;
+    color: #c64d57;
+}
+
+.features, .analyzer {
+    text-align: center;
+    padding: 75px 10%;
+}
+
+.features h2, .analyzer h2 {
+    font-size: 32px;
+}
+
+.section-subtitle {
+    color: #777;
+    margin: 12px 0 35px;
+}
+
+.feature-container {
+    display: flex;
+    gap: 20px;
+}
+
+.feature {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    flex: 1;
+    box-shadow: 0 5px 25px #00000008;
+}
+
+.feature h3 {
+    color: #6558e8;
+    margin-bottom: 15px;
+}
+
+.feature p {
+    color: #777;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.analyzer {
+    background: #f0efff;
+}
+
+.analyzer p {
+    color: #777;
+    margin: 15px 0;
+}
+
+textarea {
+    width: 100%;
+    max-width: 750px;
+    height: 150px;
+    padding: 18px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    resize: vertical;
+    font-size: 15px;
+    display: block;
+    margin: 25px auto;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #20213a;
+    color: white;
+    line-height: 2;
+}
+
+@media(max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    nav {
+        width: 100%;
+        order: 3;
+    }
+
+    nav a {
+        margin: 0 8px 0 0;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-card {
+        width: 100%;
+    }
+
+    .feature-container {
+        flex-direction: column;
+    }
+}
+
+/* PROJECT ANALYSIS REPORT */
+
+.report {
+    background: white;
+    padding: 30px;
+    margin-top: 35px;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 5px 25px #00000010;
+}
+
+.report h2 {
+    color: #6558e8;
+    margin-bottom: 25px;
+}
+
+.report h3 {
+    margin-top: 25px;
+    margin-bottom: 12px;
+    color: #252541;
+    font-size: 18px;
+}
+
+.report p {
+    background: #f7f7ff;
+    padding: 15px;
+    border-radius: 8px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+}
+
+.report ul,
+.report ol {
+    padding-left: 25px;
+    line-height: 2;
+    color: #555;
+}
+
+.generated-brief {
+    width: 100%;
+    height: 250px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.check-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px;
+    color: #555;
+}
+
+.check-item input {
+    accent-color: #6558e8;
+}
+
+/* PRIORITY QUESTIONS */
+
+.report ol li {
+    padding: 8px;
+    margin-bottom: 7px;
+    background: #f8f7ff;
+    border-radius: 6px;
+}
+
+/* GENERATED BRIEF */
+
+.generated-brief {
+    background: #fcfcff;
+    color: #252541;
+    outline: none;
+}
+
+.generated-brief:focus {
+    border-color: #6558e8;
+}
+
+/* PDF PRINT DESIGN */
+
+@media print {
+
+    body * {
+        visibility: hidden;
+    }
+
+    #results,
+    #results * {
+        visibility: visible;
+    }
+
+    #results {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .report {
+        box-shadow: none;
+        border: none;
+        padding: 15px;
+    }
+
+    .report button {
+        display: none !important;
+    }
+
+    .generated-brief {
+        border: 1px solid #ddd;
+        resize: none;
+        height: 300px;
+    }
+
+}

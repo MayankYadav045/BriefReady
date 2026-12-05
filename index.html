@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BriefReady | Project Brief Review</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">✦ BriefReady</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#analyzer">Review Project</a>
+        </nav>
+        <a href="#analyzer" class="nav-btn">Get Started →</a>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tag">PROJECT CLARITY PLATFORM</span>
+
+            <h1>Turn vague requests into
+                <span>clear project plans.</span>
+            </h1>
+
+            <p>
+                BriefReady helps freelancers and small teams understand
+                client requirements, identify missing details and create
+                clear project briefs before starting work.
+            </p>
+
+            <a href="#analyzer" class="main-btn">
+                Review Your Project →
+            </a>
+
+            <p class="note">
+                ✓ No guessing. No hidden assumptions. Just clarity.
+            </p>
+        </div>
+
+        <div class="hero-card">
+            <div class="card-top">PROJECT BRIEF REVIEW</div>
+            <h3>Website Development</h3>
+
+            <div class="status green">
+                ✓ Confirmed Requirements
+                <p>Website, Product Pages</p>
+            </div>
+
+            <div class="status yellow">
+                ! Unclear Requirements
+                <p>Modern Design, Quick Delivery</p>
+            </div>
+
+            <div class="status red">
+                + Missing Information
+                <p>Budget, Deadline, Content</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <h2>How BriefReady Works</h2>
+        <p class="section-subtitle">
+            Three simple steps to achieve project clarity.
+        </p>
+
+        <div class="feature-container">
+            <div class="feature">
+                <h3>01. Paste Request</h3>
+                <p>Enter the original project request received from your client.</p>
+            </div>
+
+            <div class="feature">
+                <h3>02. Review Details</h3>
+                <p>Identify confirmed, unclear and missing requirements.</p>
+            </div>
+
+            <div class="feature">
+                <h3>03. Generate Brief</h3>
+                <p>Create an editable project brief and client questions.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="analyzer" id="analyzer">
+        <h2>Review Your Project Request</h2>
+        <p>Paste your client's project description below.</p>
+
+        <textarea id="requestInput"
+        placeholder="Example: Build a modern website for my clothing business quickly. It should have product pages and an admin panel."></textarea>
+
+        <button id="analyzeBtn" class="main-btn">
+            Analyse Request →
+        </button>
+
+        <div id="results"></div>
+    </section>
+
+    <footer>
+        <h3>✦ BriefReady</h3>
+        <p>Clarity before commitment.</p>
+        <p>Hackathon Round 2 MVP</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
